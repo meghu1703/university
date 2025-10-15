@@ -1,0 +1,5 @@
+1.design a homepage that design 'online bookstore' and name of the book store in the center [using bootstrap class not css]
+2.create a 4 column layout to show book category
+3.use bootstrap heading and style text for book discriptions
+4.apply diffrent bg colors to section like new arrival best seller.
+5.display list of books with authors and prices in a styled table

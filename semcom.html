@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+    body {
+        color: #ffffff;
+        font-family: Arial, sans-serif;
+    }
+
+    header {
+        height: 100%;
+        background-color: #78B9B5;
+        text-align: center;
+        font-size: 24px;
+        line-height: 50px;
+        border: 2px solid black;
+        color: #000000;
+    }
+
+    nav {
+        height: 100%;
+        background-color: #0F828C;
+        text-align: center;
+        font-size: 24px;
+        line-height: 50px;
+        border: 2px solid black;
+        margin: 10px 0;
+        padding: 0 20px;
+    }
+
+    nav a {
+        margin: 0 30px;
+        padding: 10px 10px;
+        text-decoration: none;
+        color: #ffffff;
+    }
+
+    .leftframe {
+        float: left;
+        background-color: #065084;
+        color: #ffffff;
+        height: 100%;
+        width: 23%;
+        border: 2px solid #065084;
+    }
+
+    .leftframe a {
+        color: #ffffff;
+    }
+
+    .rightframe {
+        float: right;
+        background-color: #065084;
+        color: #ffffff;
+        height: 100%;
+        width: 75%;
+        border: 2px solid #065084;
+    }
+</style>
+
+    </style>
+  <title>University site</title>
+</head>
+<body>
+    <header>
+        <img src="images.png" alt="images" height="40" align="left">
+
+        SEMCOM </header>
+   <nav>
+    <a href="home.html">HOME</a>
+    <a href="istar.html">ISTAR</a>
+    <a href="semcom.html">SEMCOM</a>
+    <a href="adit.html">ADIT</a>
+    <a href="mbit.html">MBIT</a>
+    </nav>
+    <div class="main">
+  <div class="leftframe">
+  <ul>
+    <li><a href="bca.html" target="deptFrame">BCA DEPT</a></li>
+    <li><a href="bba.html" target="deptFrame">BBA DEPT</a></li>
+    <li><a href="mcom.html" target="deptFrame">M.COM DEPT</a></li>
+  </ul>
+</div>
+
+<div class="rightframe">
+  <iframe name="deptFrame" src="bca.html" style="width: 100%; height: 100%; border: none;"></iframe>
+    
+</div>
+
+</body>
+</html>
